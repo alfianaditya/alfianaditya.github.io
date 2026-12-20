@@ -2069,8 +2069,56 @@
     "client": null,
     "company": "Politeknik Elektronika Negeri Surabaya",
     "featured": false,
-    "cover": null,
-    "gallery": [],
+    "cover": {
+      "src": "media/projects/k3-vr-safety-training/cover.webp",
+      "alt": "Forklift area: placing safety barriers on the blue markers"
+    },
+    "gallery": [
+      {
+        "src": "media/projects/k3-vr-safety-training/01.webp",
+        "alt": "Working at height: putting on the body harness"
+      },
+      {
+        "src": "media/projects/k3-vr-safety-training/02.webp",
+        "alt": "Working at height: hooking the harness to the scaffolding"
+      },
+      {
+        "src": "media/projects/k3-vr-safety-training/03.webp",
+        "alt": "Working at height: fitting steel pipes as guardrails on the scaffolding"
+      },
+      {
+        "src": "media/projects/k3-vr-safety-training/04.webp",
+        "alt": "Construction area: following the route marker into the site"
+      },
+      {
+        "src": "media/projects/k3-vr-safety-training/05.webp",
+        "alt": "Construction area: warning about falling tools when entering without a helmet"
+      },
+      {
+        "src": "media/projects/k3-vr-safety-training/06.webp",
+        "alt": "Construction area: picking up the safety helmet"
+      },
+      {
+        "src": "media/projects/k3-vr-safety-training/07.webp",
+        "alt": "Construction area: crouching to pass under the scaffolding"
+      },
+      {
+        "src": "media/projects/k3-vr-safety-training/08.webp",
+        "alt": "Forklift area: warning to keep a distance from the moving forklift"
+      },
+      {
+        "src": "media/projects/k3-vr-safety-training/09.webp",
+        "alt": "Forklift area: warning about tools left in the working lane"
+      },
+      {
+        "src": "media/projects/k3-vr-safety-training/10.webp",
+        "alt": "Forklift area: warning that the barrier is not placed correctly"
+      },
+      {
+        "src": "media/projects/k3-vr-safety-training/11.webp",
+        "alt": "Forklift area: result screen with all three objectives completed"
+      }
+    ],
     "links": [],
     "info": [
       {
@@ -2101,7 +2149,8 @@
       "Unity",
       "C#",
       "Virtual Reality"
-    ]
+    ],
+    "wideGallery": true
   },
   {
     "client": null,
