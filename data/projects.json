@@ -2202,7 +2202,10 @@
     "client": null,
     "company": "Personal project",
     "featured": false,
-    "cover": null,
+    "cover": {
+      "src": "media/projects/beat-immersive/cover.webp",
+      "alt": "Beat Immersive - webcam hand tracking during a song, with a rock gesture note, score and combo"
+    },
     "gallery": [],
     "links": [],
     "info": [
