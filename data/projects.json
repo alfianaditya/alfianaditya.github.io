@@ -1481,97 +1481,6 @@
     ]
   },
   {
-    "slug": "forta-cafe-pos",
-    "title": "Café Point of Sale",
-    "client": null,
-    "company": "FORTA Technology",
-    "category": "Web Development",
-    "taxonomy": {
-      "web": "business-apps"
-    },
-    "links": [
-      {
-        "label": "Try the earlier demo",
-        "url": "https://forta.my.id/demo/kafe/"
-      }
-    ],
-    "info": [],
-    "featured": true,
-    "cover": {
-      "src": "media/projects/forta-cafe-pos/cover.webp",
-      "alt": "Daily sales summary for the café owner"
-    },
-    "gallery": [
-      {
-        "src": "media/projects/forta-cafe-pos/01.webp",
-        "alt": "Cashier shifts with counted cash and differences"
-      },
-      {
-        "src": "media/projects/forta-cafe-pos/02.webp",
-        "alt": "Sales and payment method report"
-      },
-      {
-        "src": "media/projects/forta-cafe-pos/03.webp",
-        "alt": "Menu availability for the day"
-      }
-    ],
-    "contributions": [
-      "Implemented menu, category, price and availability management for the owner.",
-      "Stored orders and payments on the device first, then sent them in order. Repeated deliveries are recorded once.",
-      "Recalculated every total on the server and rejected transactions that do not match.",
-      "Required a supervisor PIN for cancellations, refunds and large discounts."
-    ],
-    "technologies": [
-      "Next.js",
-      "React",
-      "TypeScript",
-      "PostgreSQL",
-      "Prisma",
-      "Docker"
-    ],
-    "order": 202,
-    "year": "2026",
-    "role": "Full Stack Developer",
-    "summary": "A point-of-sale app for cafés that keeps taking orders when the internet drops.",
-    "overview": [
-      "Covers orders, payments, bar and kitchen screens, shifts, menu and sales reports. Each café runs its own installation."
-    ]
-  },
-  {
-    "slug": "forta-laundry-pos",
-    "title": "Laundry Point of Sale",
-    "client": null,
-    "company": "FORTA Technology",
-    "category": "Web Development",
-    "taxonomy": {
-      "web": "business-apps"
-    },
-    "links": [
-      {
-        "label": "Try the demo",
-        "url": "https://forta.my.id/demo/laundry/"
-      }
-    ],
-    "info": [],
-    "featured": false,
-    "cover": {
-      "src": "media/projects/forta-laundry-pos/cover.webp",
-      "alt": "Laundry cashier with machine status, services and a new order"
-    },
-    "gallery": [],
-    "contributions": [
-      "Implemented administration features for customer, service, pricing and transaction-history management."
-    ],
-    "technologies": [],
-    "order": 203,
-    "year": "2026",
-    "role": "Full Stack Developer",
-    "summary": "A laundry POS that tracks customer orders, transactions, service status and order progress from intake to completion.",
-    "overview": [
-      "Developed a laundry Point of Sale (POS) application to manage customer orders, transactions, service status and order progress from intake to completion."
-    ]
-  },
-  {
     "slug": "media-ent",
     "title": "Media ENT",
     "client": null,
@@ -2358,7 +2267,7 @@
     ],
     "cover": {
       "src": "media/projects/forta-simrs/cover.webp",
-      "alt": "Doctor home screen with a critical lab value alert and the current patient"
+      "alt": "Nurse queue board with the next patient to call"
     },
     "gallery": [
       {
@@ -2367,11 +2276,11 @@
       },
       {
         "src": "media/projects/forta-simrs/02.webp",
-        "alt": "Examination screen with vital signs, SOAP notes, diagnosis and prescription"
+        "alt": "Finished examination with SOAP notes, vital signs and diagnosis"
       },
       {
         "src": "media/projects/forta-simrs/03.webp",
-        "alt": "Cashier bill with insurer coverage and payment"
+        "alt": "Medicine stock with low and expired items marked"
       }
     ]
   },
@@ -2528,20 +2437,20 @@
     ],
     "cover": {
       "src": "media/projects/forta-seafood-scm/cover.webp",
-      "alt": "Receiving records next to a lot trace result"
+      "alt": "Plant overview with material flow and records that need attention"
     },
     "gallery": [
       {
         "src": "media/projects/forta-seafood-scm/01.webp",
-        "alt": "Trace of one lot from supplier to shipment"
+        "alt": "Trace of one lot from fishing vessel to shipment"
       },
       {
         "src": "media/projects/forta-seafood-scm/02.webp",
-        "alt": "Cold storage temperature excursions waiting for QA"
+        "alt": "Shipment page with validation issues and source lots"
       },
       {
         "src": "media/projects/forta-seafood-scm/03.webp",
-        "alt": "Lots inside one shipment with their raw material sources"
+        "alt": "Cold storage temperatures and excursions"
       }
     ]
   },
@@ -2590,7 +2499,7 @@
     "gallery": [
       {
         "src": "media/projects/forta-runhub/01.webp",
-        "alt": "Review queue for QRIS payment proofs"
+        "alt": "Race results in the organizer dashboard"
       },
       {
         "src": "media/projects/forta-runhub/02.webp",
@@ -2651,7 +2560,7 @@
       },
       {
         "src": "media/projects/forta-gym/02.webp",
-        "alt": "Expiry reminders, renewal and member card on a phone"
+        "alt": "Front desk, expiry reminders and cash screens on a phone"
       },
       {
         "src": "media/projects/forta-gym/03.webp",
@@ -2698,5 +2607,114 @@
     ],
     "cover": null,
     "gallery": []
+  },
+  {
+    "slug": "cafe-pos",
+    "title": "Café Point of Sale",
+    "client": null,
+    "company": null,
+    "category": "Web Development",
+    "taxonomy": {
+      "web": "business-apps"
+    },
+    "links": [],
+    "info": [],
+    "featured": true,
+    "cover": null,
+    "gallery": [],
+    "contributions": [
+      "Implemented administrative features for managing products and menu categories to improve operational visibility."
+    ],
+    "technologies": [],
+    "order": 202,
+    "year": "2026",
+    "role": "Full Stack Developer",
+    "summary": "A point-of-sale application for café operations: order entry, menu and price management, transactions and sales monitoring.",
+    "overview": [
+      "Developed a Point of Sale (POS) application for café operations, supporting order entry, menu and price management, transaction processing, sales monitoring and transaction history."
+    ]
+  },
+  {
+    "slug": "laundry-pos",
+    "title": "Laundry Point of Sale",
+    "client": null,
+    "company": null,
+    "category": "Web Development",
+    "taxonomy": {
+      "web": "business-apps"
+    },
+    "links": [],
+    "info": [],
+    "featured": false,
+    "cover": null,
+    "gallery": [],
+    "contributions": [
+      "Implemented administration features for customer, service, pricing and transaction-history management."
+    ],
+    "technologies": [],
+    "order": 203,
+    "year": "2026",
+    "role": "Full Stack Developer",
+    "summary": "A laundry POS that tracks customer orders, transactions, service status and order progress from intake to completion.",
+    "overview": [
+      "Developed a laundry Point of Sale (POS) application to manage customer orders, transactions, service status and order progress from intake to completion."
+    ]
+  },
+  {
+    "slug": "forta-pos-cafe",
+    "title": "Café POS - Cashier & Back Office",
+    "client": null,
+    "company": "FORTA Technology",
+    "category": "Web Development",
+    "taxonomy": {
+      "web": "business-apps"
+    },
+    "links": [],
+    "info": [
+      {
+        "label": "Status",
+        "value": "First version"
+      }
+    ],
+    "featured": true,
+    "cover": {
+      "src": "media/projects/forta-pos-cafe/cover.webp",
+      "alt": "Daily sales summary for the café owner"
+    },
+    "gallery": [
+      {
+        "src": "media/projects/forta-pos-cafe/01.webp",
+        "alt": "Cashier shifts with counted cash and differences"
+      },
+      {
+        "src": "media/projects/forta-pos-cafe/02.webp",
+        "alt": "Sales and payment method report"
+      },
+      {
+        "src": "media/projects/forta-pos-cafe/03.webp",
+        "alt": "Menu availability for the day"
+      }
+    ],
+    "contributions": [
+      "Implemented menu, category, price and availability management for the owner.",
+      "Stored orders and payments on the device first, then sent them in order. Repeated deliveries are recorded once.",
+      "Recalculated every total on the server and rejected transactions that do not match.",
+      "Required a supervisor PIN for cancellations, refunds and large discounts."
+    ],
+    "technologies": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "PostgreSQL",
+      "Prisma",
+      "Docker"
+    ],
+    "order": 196,
+    "year": "2026",
+    "role": "Full Stack Developer",
+    "summary": "A point-of-sale app for cafés that keeps taking orders when the internet drops.",
+    "overview": [
+      "Covers orders, payments, bar and kitchen screens, shifts, menu and sales reports. Each café runs its own installation."
+    ]
   }
 ]
