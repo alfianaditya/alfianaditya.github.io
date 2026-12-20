@@ -2195,10 +2195,67 @@
     "company": "Ecosity team",
     "featured": false,
     "cover": {
-      "src": "media/projects/red-life-ai-virtual-assistant/cover.webp",
-      "alt": "REDLIFE: Survival on Mars - a Mars landscape with the assistant LISA talking to the player"
+      "src": "media/projects/redlife-survival-on-mars/cover.webp",
+      "alt": "Glass habitat dome on the surface of Mars"
     },
-    "gallery": [],
+    "gallery": [
+      {
+        "src": "media/projects/redlife-survival-on-mars/01.webp",
+        "alt": "Abandoned outpost with a broken satellite dish"
+      },
+      {
+        "src": "media/projects/redlife-survival-on-mars/02.webp",
+        "alt": "Inventory with equipment slots, items and control hints"
+      },
+      {
+        "src": "media/projects/redlife-survival-on-mars/03.webp",
+        "alt": "Inventory with one equipped item and nine stored items"
+      },
+      {
+        "src": "media/projects/redlife-survival-on-mars/04.webp",
+        "alt": "Crafting menu showing the materials for a steel plate"
+      },
+      {
+        "src": "media/projects/redlife-survival-on-mars/05.webp",
+        "alt": "Crafting machine inside the base"
+      },
+      {
+        "src": "media/projects/redlife-survival-on-mars/06.webp",
+        "alt": "Prompt to charge at the oxygen charger"
+      },
+      {
+        "src": "media/projects/redlife-survival-on-mars/07.webp",
+        "alt": "Storage room with supply crates on shelves"
+      },
+      {
+        "src": "media/projects/redlife-survival-on-mars/08.webp",
+        "alt": "Battery charger and oxygen charger in the base wall"
+      },
+      {
+        "src": "media/projects/redlife-survival-on-mars/09.webp",
+        "alt": "Small canister lying on the base floor"
+      },
+      {
+        "src": "media/projects/redlife-survival-on-mars/10.webp",
+        "alt": "Damaged dome with the player HUD, a low-level warning and an unlocked blueprint"
+      },
+      {
+        "src": "media/projects/redlife-survival-on-mars/11.webp",
+        "alt": "Wreckage scattered on the Mars surface at night"
+      },
+      {
+        "src": "media/projects/redlife-survival-on-mars/12.webp",
+        "alt": "Side of a large rover with its ladder and wheels"
+      },
+      {
+        "src": "media/projects/redlife-survival-on-mars/13.webp",
+        "alt": "Mars landscape with mountains under an orange sky"
+      },
+      {
+        "src": "media/projects/red-life-ai-virtual-assistant/cover.webp",
+        "alt": "The assistant LISA talking to the player on the Mars surface"
+      }
+    ],
     "links": [],
     "info": [
       {
@@ -2227,7 +2284,8 @@
     "contributions": [],
     "technologies": [
       "Unreal Engine 5"
-    ]
+    ],
+    "wideGallery": true
   },
   {
     "client": null,
