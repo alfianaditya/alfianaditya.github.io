@@ -15,7 +15,17 @@
     ],
     "contributions": [],
     "technologies": [],
-    "projects": []
+    "projects": [
+      "forta-saas-platform",
+      "forta-simrs",
+      "forta-hris",
+      "forta-ims",
+      "forta-seafood-scm",
+      "forta-runhub",
+      "forta-gym",
+      "forta-pos-cafe",
+      "forta-fia"
+    ]
   },
   {
     "id": "molca-freelance",
@@ -57,7 +67,9 @@
     ],
     "contributions": [],
     "technologies": [],
-    "projects": []
+    "projects": [
+      "forta-company-profile"
+    ]
   },
   {
     "id": "molca-intern-2026",
