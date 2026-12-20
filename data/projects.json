@@ -67,6 +67,18 @@
     },
     "gallery": [
       {
+        "src": "media/projects/savior-vr-arecaverse/03.webp",
+        "alt": "Savior VR: Arecaverse - holding a hose with both hands next to a row of pipe valves"
+      },
+      {
+        "src": "media/projects/savior-vr-arecaverse/04.webp",
+        "alt": "Savior VR: Arecaverse - storage tank with pumps and pipes inside the plant"
+      },
+      {
+        "src": "media/projects/savior-vr-arecaverse/05.webp",
+        "alt": "Savior VR: Arecaverse - handheld infrared thermometer"
+      },
+      {
         "src": "media/projects/savior-vr-arecaverse/01.webp",
         "alt": "Savior VR: Arecaverse - safety quiz on handling a worker exposed to phosphoric acid"
       },
@@ -76,7 +88,8 @@
       }
     ],
     "links": [],
-    "info": []
+    "info": [],
+    "fillLastImage": true
   },
   {
     "slug": "digital-twin-pltu-labuan",
