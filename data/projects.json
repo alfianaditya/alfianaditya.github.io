@@ -1454,10 +1454,18 @@
     "taxonomy": {
       "web": "saas-cms"
     },
-    "links": [],
+    "links": [
+      {
+        "label": "Visit the website",
+        "url": "https://forta.my.id/"
+      }
+    ],
     "info": [],
     "featured": true,
-    "cover": null,
+    "cover": {
+      "src": "media/projects/forta-company-profile/cover.webp",
+      "alt": "FORTA Technology website homepage"
+    },
     "gallery": [],
     "contributions": [
       "Built an administrative CMS to manage company information, services, project portfolios and website content dynamically.",
@@ -1481,21 +1489,52 @@
     "taxonomy": {
       "web": "business-apps"
     },
-    "links": [],
+    "links": [
+      {
+        "label": "Try the earlier demo",
+        "url": "https://forta.my.id/demo/kafe/"
+      }
+    ],
     "info": [],
     "featured": true,
-    "cover": null,
-    "gallery": [],
-    "contributions": [
-      "Implemented administrative features for managing products and menu categories to improve operational visibility."
+    "cover": {
+      "src": "media/projects/forta-cafe-pos/cover.webp",
+      "alt": "Daily sales summary for the café owner"
+    },
+    "gallery": [
+      {
+        "src": "media/projects/forta-cafe-pos/01.webp",
+        "alt": "Cashier shifts with counted cash and differences"
+      },
+      {
+        "src": "media/projects/forta-cafe-pos/02.webp",
+        "alt": "Sales and payment method report"
+      },
+      {
+        "src": "media/projects/forta-cafe-pos/03.webp",
+        "alt": "Menu availability for the day"
+      }
     ],
-    "technologies": [],
+    "contributions": [
+      "Implemented menu, category, price and availability management for the owner.",
+      "Stored orders and payments on the device first, then sent them in order. Repeated deliveries are recorded once.",
+      "Recalculated every total on the server and rejected transactions that do not match.",
+      "Required a supervisor PIN for cancellations, refunds and large discounts."
+    ],
+    "technologies": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "PostgreSQL",
+      "Prisma",
+      "Docker"
+    ],
     "order": 202,
     "year": "2026",
     "role": "Full Stack Developer",
-    "summary": "A point-of-sale application for café operations: order entry, menu and price management, transactions and sales monitoring.",
+    "summary": "A point-of-sale app for cafés that keeps taking orders when the internet drops.",
     "overview": [
-      "Developed a Point of Sale (POS) application for café operations, supporting order entry, menu and price management, transaction processing, sales monitoring and transaction history."
+      "Covers orders, payments, bar and kitchen screens, shifts, menu and sales reports. Each café runs its own installation."
     ]
   },
   {
@@ -1507,10 +1546,18 @@
     "taxonomy": {
       "web": "business-apps"
     },
-    "links": [],
+    "links": [
+      {
+        "label": "Try the demo",
+        "url": "https://forta.my.id/demo/laundry/"
+      }
+    ],
     "info": [],
     "featured": false,
-    "cover": null,
+    "cover": {
+      "src": "media/projects/forta-laundry-pos/cover.webp",
+      "alt": "Laundry cashier with machine status, services and a new order"
+    },
     "gallery": [],
     "contributions": [
       "Implemented administration features for customer, service, pricing and transaction-history management."
@@ -2262,5 +2309,394 @@
       "C#",
       "Android"
     ]
+  },
+  {
+    "client": null,
+    "company": "FORTA Technology",
+    "category": "Web Development",
+    "year": "2026",
+    "role": "Full Stack Developer",
+    "links": [],
+    "metrics": [
+      {
+        "value": "493",
+        "label": "automated tests passing in Release 1"
+      }
+    ],
+    "slug": "forta-simrs",
+    "title": "SIMRS - Outpatient Hospital System",
+    "taxonomy": {
+      "web": "business-systems"
+    },
+    "featured": true,
+    "order": 190,
+    "technologies": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "PostgreSQL",
+      "Prisma",
+      "Tailwind CSS",
+      "Docker"
+    ],
+    "info": [
+      {
+        "label": "Status",
+        "value": "Release 1, in testing"
+      }
+    ],
+    "summary": "A hospital system for outpatient care, covering registration, queue, examination, lab, pharmacy and cashier.",
+    "overview": [
+      "Consultation, treatment, lab and medicine costs go into one bill. The cashier can take payment only after the medical record is locked, the prescription is finished and lab results are verified.",
+      "Each hospital runs its own installation. Release 1 does not connect to BPJS or SATUSEHAT yet, and an outside penetration test is still required before it handles real patients."
+    ],
+    "contributions": [
+      "Built separate screens for registration, nurses, doctors, pharmacists, lab analysts, cashiers and administrators.",
+      "Checked permissions in the service layer and again in database triggers, which also write the audit trail.",
+      "Added critical lab value alerts, drug allergy warnings and medicine stock per batch.",
+      "Load tested with 450,000 generated visits. At peak load on a laptop, 95% of registrations were saved within 162 ms."
+    ],
+    "cover": {
+      "src": "media/projects/forta-simrs/cover.webp",
+      "alt": "Doctor home screen with a critical lab value alert and the current patient"
+    },
+    "gallery": [
+      {
+        "src": "media/projects/forta-simrs/01.webp",
+        "alt": "Public queue board for six clinics"
+      },
+      {
+        "src": "media/projects/forta-simrs/02.webp",
+        "alt": "Examination screen with vital signs, SOAP notes, diagnosis and prescription"
+      },
+      {
+        "src": "media/projects/forta-simrs/03.webp",
+        "alt": "Cashier bill with insurer coverage and payment"
+      }
+    ]
+  },
+  {
+    "client": null,
+    "company": "FORTA Technology",
+    "category": "Web Development",
+    "year": "2026",
+    "role": "Full Stack Developer",
+    "links": [],
+    "slug": "forta-hris",
+    "title": "HRIS - Attendance & Payroll",
+    "taxonomy": {
+      "web": "business-systems"
+    },
+    "featured": true,
+    "order": 191,
+    "technologies": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "PostgreSQL",
+      "Prisma",
+      "Docker"
+    ],
+    "info": [
+      {
+        "label": "Status",
+        "value": "First version"
+      }
+    ],
+    "summary": "Attendance, leave, overtime and payroll for one company, with clock-in and payslips on the employee’s phone.",
+    "overview": [
+      "HR locks attendance, the payroll team calculates salaries and the directors approve them. Employees clock in with a photo and location. If the internet drops, the entry stays on the phone and is sent later."
+    ],
+    "contributions": [
+      "Wrote the payroll calculation for BPJS, PPh 21 tax, overtime, holiday allowance and final pay, with the formula and source shown for every figure.",
+      "Encrypted salaries, bank accounts and national ID numbers. Administrators have no way to view pay.",
+      "Separated duties so the person who calculates payroll cannot approve it.",
+      "Measured 250 salaries calculated in 6.2 seconds on a laptop."
+    ],
+    "cover": {
+      "src": "media/projects/forta-hris/cover.webp",
+      "alt": "HR home screen with the requests that hold back the monthly attendance lock"
+    },
+    "gallery": [
+      {
+        "src": "media/projects/forta-hris/01.webp",
+        "alt": "Attendance report per employee"
+      },
+      {
+        "src": "media/projects/forta-hris/02.webp",
+        "alt": "Employee home and clock-in screens on a phone"
+      },
+      {
+        "src": "media/projects/forta-hris/03.webp",
+        "alt": "Payroll periods"
+      }
+    ]
+  },
+  {
+    "client": null,
+    "company": "FORTA Technology",
+    "category": "Web Development",
+    "year": "2026",
+    "role": "Full Stack Developer",
+    "links": [],
+    "slug": "forta-ims",
+    "title": "IMS - Inventory Management",
+    "taxonomy": {
+      "web": "business-systems"
+    },
+    "featured": true,
+    "order": 192,
+    "technologies": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "PostgreSQL",
+      "Prisma",
+      "Docker"
+    ],
+    "info": [
+      {
+        "label": "Status",
+        "value": "First version"
+      }
+    ],
+    "summary": "Stock management for shops and distributors with one to five locations.",
+    "overview": [
+      "Staff receive, issue and count goods from a phone. Supervisors settle count differences, purchasing orders new stock and the owner sees its value."
+    ],
+    "contributions": [
+      "Built a stock ledger that rejects direct balance changes and never lets a quantity go below zero.",
+      "Made stock counting work offline, without stopping sales while a count is running.",
+      "Added restock suggestions based on minimum levels, targets, pack size and goods already ordered.",
+      "Hid purchase prices and stock value from staff roles in the server response."
+    ],
+    "cover": {
+      "src": "media/projects/forta-ims/cover.webp",
+      "alt": "Restock suggestions per location"
+    },
+    "gallery": [
+      {
+        "src": "media/projects/forta-ims/01.webp",
+        "alt": "Stock per location with low items marked"
+      },
+      {
+        "src": "media/projects/forta-ims/02.webp",
+        "alt": "Warehouse home and stock screens on a phone"
+      },
+      {
+        "src": "media/projects/forta-ims/03.webp",
+        "alt": "Stock value report"
+      }
+    ]
+  },
+  {
+    "client": null,
+    "company": "FORTA Technology",
+    "category": "Web Development",
+    "year": "2026",
+    "role": "Full Stack Developer",
+    "links": [],
+    "slug": "forta-seafood-scm",
+    "title": "Seafood Supply Chain Traceability",
+    "taxonomy": {
+      "web": "business-systems"
+    },
+    "featured": true,
+    "order": 193,
+    "technologies": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "PostgreSQL",
+      "Prisma",
+      "Tailwind CSS"
+    ],
+    "info": [
+      {
+        "label": "Status",
+        "value": "Portfolio demo"
+      }
+    ],
+    "summary": "Traces frozen tuna from the fishing vessel to the shipment, including the temperature evidence.",
+    "overview": [
+      "Suppliers, raw material lots, process batches, finished lots and shipments stay linked as fish is split and combined. Approved records also feed the monthly sheet that staff enter into STELINA, the government traceability system. The app does not submit to STELINA itself."
+    ],
+    "contributions": [
+      "Built two-level approval, with a database trigger that blocks changes to the audit log.",
+      "Imported temperature logger files and held affected lots until QA decided what to do with them.",
+      "Added lot tracing in both directions and reports in PDF and CSV."
+    ],
+    "cover": {
+      "src": "media/projects/forta-seafood-scm/cover.webp",
+      "alt": "Receiving records next to a lot trace result"
+    },
+    "gallery": [
+      {
+        "src": "media/projects/forta-seafood-scm/01.webp",
+        "alt": "Trace of one lot from supplier to shipment"
+      },
+      {
+        "src": "media/projects/forta-seafood-scm/02.webp",
+        "alt": "Cold storage temperature excursions waiting for QA"
+      },
+      {
+        "src": "media/projects/forta-seafood-scm/03.webp",
+        "alt": "Lots inside one shipment with their raw material sources"
+      }
+    ]
+  },
+  {
+    "client": null,
+    "company": "FORTA Technology",
+    "category": "Web Development",
+    "year": "2026",
+    "role": "Full Stack Developer",
+    "links": [],
+    "slug": "forta-runhub",
+    "title": "RunHub - Running Event Platform",
+    "taxonomy": {
+      "web": "business-systems"
+    },
+    "featured": true,
+    "order": 194,
+    "technologies": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Supabase",
+      "PostgreSQL",
+      "Tailwind CSS"
+    ],
+    "info": [
+      {
+        "label": "Status",
+        "value": "Online test version"
+      }
+    ],
+    "summary": "Runs a race from registration and payment to check-in, results and certificates.",
+    "overview": [
+      "Several organizers share one application while their data stays separate. Runners do not need an account. One private link shows their payment status, QR ticket and certificate."
+    ],
+    "contributions": [
+      "Isolated each organization with PostgreSQL row-level security and tested it against the database.",
+      "Built the QRIS payment review, where a ticket becomes active only after the proof is accepted.",
+      "Made check-in safe when two volunteers scan the same ticket at once.",
+      "Added Excel import for results, rankings and certificates with a public verification page."
+    ],
+    "cover": {
+      "src": "media/projects/forta-runhub/cover.webp",
+      "alt": "Organizer analytics for registrations, payments and jersey sizes"
+    },
+    "gallery": [
+      {
+        "src": "media/projects/forta-runhub/01.webp",
+        "alt": "Review queue for QRIS payment proofs"
+      },
+      {
+        "src": "media/projects/forta-runhub/02.webp",
+        "alt": "Event overview with pending payments and quota per category"
+      },
+      {
+        "src": "media/projects/forta-runhub/03.webp",
+        "alt": "Public race results page"
+      }
+    ]
+  },
+  {
+    "client": null,
+    "company": "FORTA Technology",
+    "category": "Web Development",
+    "year": "2026",
+    "role": "Full Stack Developer",
+    "links": [],
+    "slug": "forta-gym",
+    "title": "Gym Membership & Website",
+    "taxonomy": {
+      "web": "business-systems"
+    },
+    "featured": false,
+    "order": 195,
+    "technologies": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "PostgreSQL",
+      "Prisma",
+      "Docker"
+    ],
+    "info": [
+      {
+        "label": "Status",
+        "value": "First version"
+      }
+    ],
+    "summary": "A gym website and front desk app for visits, renewals, payments and expiry reminders.",
+    "overview": [
+      "Staff search for a member by name, code or WhatsApp number and record the visit. Prices and opening hours on the public website follow the app settings."
+    ],
+    "contributions": [
+      "Built renewals for regular and student prices. Renewing early extends the current period.",
+      "Prepared WhatsApp reminders for memberships about to expire, which staff send themselves.",
+      "Created a member card with a QR code that opens from a link, without an account.",
+      "Added daily cash closing and income reports for the owner."
+    ],
+    "cover": {
+      "src": "media/projects/forta-gym/cover.webp",
+      "alt": "Front desk with member search and today’s visits"
+    },
+    "gallery": [
+      {
+        "src": "media/projects/forta-gym/01.webp",
+        "alt": "Owner report with daily and monthly income"
+      },
+      {
+        "src": "media/projects/forta-gym/02.webp",
+        "alt": "Expiry reminders, renewal and member card on a phone"
+      },
+      {
+        "src": "media/projects/forta-gym/03.webp",
+        "alt": "Member page with validity, visits and payments"
+      }
+    ]
+  },
+  {
+    "client": null,
+    "company": "FORTA Technology",
+    "category": "AI",
+    "year": "2026",
+    "role": "Software Engineer",
+    "links": [],
+    "slug": "forta-fia",
+    "title": "FIA - Forta Intelligent Assistant",
+    "taxonomy": {
+      "ai": "developer-tools"
+    },
+    "featured": false,
+    "order": 27,
+    "technologies": [
+      "TypeScript",
+      "Node.js",
+      "Claude Code",
+      "Discord API",
+      "GitHub API",
+      "SQLite"
+    ],
+    "info": [
+      {
+        "label": "Status",
+        "value": "Phase 1 prototype"
+      }
+    ],
+    "summary": "Lets a developer hand a GitHub issue to a coding agent from Discord and review the result before it becomes a pull request.",
+    "overview": [
+      "A Discord bot passes the job to a local agent, which runs Claude Code in its own Git worktree under a separate Windows account. Nothing reaches GitHub until the developer presses Create PR."
+    ],
+    "contributions": [
+      "Built the Discord bot, job states and the API between the server and the local agent.",
+      "Kept tokens out of command lines, logs and the coding agent’s environment.",
+      "Committed only the files staged at review, so the pushed change matches the approved diff."
+    ],
+    "cover": null,
+    "gallery": []
   }
 ]

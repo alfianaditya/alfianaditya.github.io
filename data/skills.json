@@ -3,34 +3,87 @@
     {
       "id": "languages",
       "label": "Programming Languages",
-      "items": ["C#", "Python", "PHP", "JavaScript", "C++", "Unreal Engine Blueprint", "Lua"]
+      "items": [
+        "C#",
+        "Python",
+        "PHP",
+        "JavaScript",
+        "C++",
+        "Unreal Engine Blueprint",
+        "Lua",
+        "TypeScript"
+      ]
     },
     {
       "id": "game",
       "label": "Software & Game Development",
-      "items": ["Unity", "Unreal Engine 5", "Virtual Reality", "Meta XR SDK"]
+      "items": [
+        "Unity",
+        "Unreal Engine 5",
+        "Virtual Reality",
+        "Meta XR SDK"
+      ]
     },
     {
       "id": "web",
       "label": "Web Development",
-      "items": ["React", "Vue.js", "Laravel", "Tailwind CSS", "Django", "REST API", "WebSocket", "Socket.IO"]
+      "items": [
+        "React",
+        "Vue.js",
+        "Laravel",
+        "Tailwind CSS",
+        "Django",
+        "REST API",
+        "WebSocket",
+        "Socket.IO",
+        "Next.js",
+        "Node.js"
+      ]
     },
     {
       "id": "ai",
       "label": "AI & Machine Learning",
-      "items": ["TensorFlow", "PyTorch", "Hugging Face", "BERT", "Deep Neural Network", "Fuzzy Logic"]
+      "items": [
+        "TensorFlow",
+        "PyTorch",
+        "Hugging Face",
+        "BERT",
+        "Deep Neural Network",
+        "Fuzzy Logic"
+      ]
     },
     {
       "id": "database",
       "label": "Database",
-      "items": ["MySQL", "SQLite", "phpMyAdmin"]
+      "items": [
+        "MySQL",
+        "SQLite",
+        "phpMyAdmin",
+        "PostgreSQL",
+        "Prisma",
+        "Supabase"
+      ]
     },
     {
       "id": "tools",
       "label": "Tools & Platforms",
-      "items": ["Git", "VS Code", "Postman", "Figma", "Draw.io", "Notion", "Miro"]
+      "items": [
+        "Git",
+        "VS Code",
+        "Postman",
+        "Figma",
+        "Draw.io",
+        "Notion",
+        "Miro",
+        "Docker",
+        "Claude Code",
+        "Discord API",
+        "GitHub API"
+      ]
     }
   ],
   "uncategorizedLabel": "Also used",
-  "hidden": ["Android"]
+  "hidden": [
+    "Android"
+  ]
 }

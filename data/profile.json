@@ -173,22 +173,26 @@
       {
         "id": "web",
         "title": "Web & Software",
-        "summary": "SaaS, CMS and point-of-sale apps at FORTA, plus campus and freelance websites.",
+        "summary": "Hospital, HR, inventory and point-of-sale apps at FORTA, plus campus and freelance websites.",
         "noun": "projects",
         "cover": {
           "src": "media/projects/media-ent/cover.webp",
           "alt": "Media ENT website"
         },
-        "pageTitle": "Web platforms, from SaaS to campus websites",
+        "pageTitle": "Web platforms, from hospital systems to campus websites",
         "pageText": "Full-stack work at FORTA Technology, frontend work for the EEPIS News and Network Team, and freelance and internship projects in Laravel, Django, Vue.js and React.",
         "subcategories": [
+          {
+            "id": "business-systems",
+            "label": "Business systems"
+          },
           {
             "id": "saas-cms",
             "label": "SaaS & CMS"
           },
           {
             "id": "business-apps",
-            "label": "Business apps (POS & cashier)"
+            "label": "POS & small business apps"
           },
           {
             "id": "websites",
@@ -215,8 +219,8 @@
           "src": "media/projects/red-life-ai-virtual-assistant/cover.webp",
           "alt": "LISA, the AI assistant in REDLIFE, talking to the player in Unreal Engine 5"
         },
-        "pageTitle": "AI virtual assistants",
-        "pageText": "Intent classification, player-status models and assistant interfaces connected to real-time 3D applications.",
+        "pageTitle": "AI assistants and tools",
+        "pageText": "Intent classification, player-status models and assistant interfaces for real-time 3D applications, plus a coding agent run from Discord.",
         "subcategories": [
           {
             "id": "assistant",
@@ -225,6 +229,10 @@
           {
             "id": "computer-vision",
             "label": "Computer vision"
+          },
+          {
+            "id": "developer-tools",
+            "label": "Developer tools"
           }
         ]
       }
