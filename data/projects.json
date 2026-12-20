@@ -2033,8 +2033,40 @@
     "client": null,
     "company": "Ecosity team",
     "featured": false,
-    "cover": null,
-    "gallery": [],
+    "cover": {
+      "src": "media/projects/ecosity-harvest-haven/cover.webp",
+      "alt": "ECOSITY main menu with the player standing in the greenhouse"
+    },
+    "gallery": [
+      {
+        "src": "media/projects/ecosity-harvest-haven/01.webp",
+        "alt": "Task list for buying and planting tomato seeds"
+      },
+      {
+        "src": "media/projects/ecosity-harvest-haven/02.webp",
+        "alt": "Prof. Jaris explaining automatic watering and fertilizing"
+      },
+      {
+        "src": "media/projects/ecosity-harvest-haven/03.webp",
+        "alt": "In-game phone with shops, garden controller and storage monitor"
+      },
+      {
+        "src": "media/projects/ecosity-harvest-haven/04.webp",
+        "alt": "Pot panel with watering and harvest actions and an empty water tank warning"
+      },
+      {
+        "src": "media/projects/ecosity-harvest-haven/05.webp",
+        "alt": "Buying fertilizer from the Evergreen Shop on the phone"
+      },
+      {
+        "src": "media/projects/ecosity-harvest-haven/06.webp",
+        "alt": "Inventory with seeds, saplings, materials, yields and furniture"
+      },
+      {
+        "src": "media/projects/ecosity-harvest-haven/07.webp",
+        "alt": "Greenhouse view with the time of day, currency and collected items"
+      }
+    ],
     "links": [],
     "info": [
       {
@@ -2063,7 +2095,8 @@
     "technologies": [
       "Unreal Engine",
       "Unreal Engine Blueprint"
-    ]
+    ],
+    "wideGallery": true
   },
   {
     "client": null,
