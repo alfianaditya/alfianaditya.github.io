@@ -2245,7 +2245,7 @@
     "featured": false,
     "cover": {
       "src": "media/projects/redlife-survival-on-mars/cover.webp",
-      "alt": "Glass habitat dome on the surface of Mars"
+      "alt": "RED LIFE: survival on mars main menu with a habitat dome and a rover"
     },
     "gallery": [
       {
@@ -2299,6 +2299,10 @@
       {
         "src": "media/projects/redlife-survival-on-mars/13.webp",
         "alt": "Mars landscape with mountains under an orange sky"
+      },
+      {
+        "src": "media/projects/redlife-survival-on-mars/14.webp",
+        "alt": "Glass habitat dome on the surface of Mars"
       },
       {
         "src": "media/projects/red-life-ai-virtual-assistant/cover.webp",
