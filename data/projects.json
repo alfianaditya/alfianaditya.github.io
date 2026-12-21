@@ -2891,6 +2891,158 @@
   {
     "client": null,
     "company": "FORTA Technology",
+    "category": "Web Development",
+    "year": "2026",
+    "role": "Full Stack Developer",
+    "links": [],
+    "slug": "forta-mes",
+    "title": "Manufacturing Execution System (MES)",
+    "taxonomy": {
+      "web": "business-systems"
+    },
+    "featured": false,
+    "order": 199,
+    "technologies": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "PostgreSQL",
+      "Prisma",
+      "Docker"
+    ],
+    "info": [
+      {
+        "label": "Status",
+        "value": "Release 1"
+      }
+    ],
+    "summary": "Production records for a food factory, from the work order and the operator screen on each line to quality tests, lot tracing and OEE.",
+    "overview": [
+      "Machines are not connected, so operators record output, rejects and stops on a tablet at the line. Supervisors plan work orders, the quality team decides which batches pass, and the plant manager reads the reports."
+    ],
+    "contributions": [
+      "Designed an operator screen that shows the state of the line in one colour, with a running timer and a reason to choose when a machine stops.",
+      "Queued taps on the tablet while the network is down and sent them with their original time once it returned.",
+      "Linked every batch to the ingredient lots it used. Holding a lot also holds the finished batches made from it, and each one is then decided separately.",
+      "Suggested the lot closest to its expiry date when a batch starts, and made the database refuse lots that are held, expired or used up.",
+      "Calculated OEE from the records, with planned stops kept apart from lost time.",
+      "Versioned recipes together with their test limits, and paired each tablet to one line with operator PINs."
+    ],
+    "cover": {
+      "src": "media/projects/forta-mes/cover.webp",
+      "alt": "Factory floor with four lines, their output through the shift and one stopped line"
+    },
+    "gallery": [
+      {
+        "src": "media/projects/forta-mes/01.webp",
+        "alt": "Operator screen with the running batch and large buttons to record output, rejects and stops"
+      },
+      {
+        "src": "media/projects/forta-mes/02.webp",
+        "alt": "Stopped line with a timer and reasons to choose from"
+      },
+      {
+        "src": "media/projects/forta-mes/03.webp",
+        "alt": "Starting a batch by checking the lot number of each ingredient"
+      },
+      {
+        "src": "media/projects/forta-mes/04.webp",
+        "alt": "Batch trace with ingredient lots, the rate during the batch and test results"
+      },
+      {
+        "src": "media/projects/forta-mes/05.webp",
+        "alt": "Ingredient lot with every batch that used it"
+      },
+      {
+        "src": "media/projects/forta-mes/06.webp",
+        "alt": "Entering quality test results against their limits"
+      },
+      {
+        "src": "media/projects/forta-mes/07.webp",
+        "alt": "OEE report with availability, performance and quality"
+      }
+    ],
+    "wideGallery": true
+  },
+  {
+    "client": null,
+    "company": "FORTA Technology",
+    "category": "Web Development",
+    "year": "2026",
+    "role": "Full Stack Developer",
+    "links": [],
+    "slug": "forta-booking",
+    "title": "Court and Room Booking",
+    "taxonomy": {
+      "web": "business-systems"
+    },
+    "featured": false,
+    "order": 199,
+    "technologies": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "PostgreSQL",
+      "Prisma",
+      "Docker"
+    ],
+    "info": [
+      {
+        "label": "Status",
+        "value": "Release 1"
+      }
+    ],
+    "summary": "Hourly booking for sports courts and meeting rooms, where customers book and pay a deposit from their phone without an account.",
+    "overview": [
+      "Customers see free hours and prices, choose several hours at once and upload proof of payment. Staff work from one daily schedule, check payments and close the till, while the owner also sets prices and reads the reports."
+    ],
+    "contributions": [
+      "Made the database refuse two bookings for the same floor at the same time, even when they arrive together.",
+      "Handled courts that share a floor, so a futsal booking also closes the two badminton courts under it.",
+      "Held unpaid hours for a limited time and released them automatically, unless a payment proof is waiting to be checked.",
+      "Calculated prices on the server and copied the price, tax and cancellation rules to each booking, so later changes leave old bookings alone.",
+      "Built weekly bookings for clubs, rescheduling, refunds and WhatsApp reminders with the message already written.",
+      "Added a daily cash count and reports on revenue, occupancy, busy hours and local tax."
+    ],
+    "cover": {
+      "src": "media/projects/forta-booking/cover.webp",
+      "alt": "Daily schedule with a column for each court and room"
+    },
+    "gallery": [
+      {
+        "src": "media/projects/forta-booking/01.webp",
+        "alt": "Customer page with free hours and prices for futsal on the chosen date"
+      },
+      {
+        "src": "media/projects/forta-booking/02.webp",
+        "alt": "Payment proof waiting to be checked and a refund still to be paid"
+      },
+      {
+        "src": "media/projects/forta-booking/03.webp",
+        "alt": "Bookings for tomorrow, each with a WhatsApp reminder button"
+      },
+      {
+        "src": "media/projects/forta-booking/04.webp",
+        "alt": "Report with revenue, occupancy and busy hours by day"
+      },
+      {
+        "src": "media/projects/forta-booking/05.webp",
+        "alt": "Booking with its remaining balance, payments and changes"
+      },
+      {
+        "src": "media/projects/forta-booking/06.webp",
+        "alt": "Cash book for one day, with a form to close the till"
+      },
+      {
+        "src": "media/projects/forta-booking/07.webp",
+        "alt": "Choosing hours, filling in the booking and paying the deposit on a phone"
+      }
+    ],
+    "wideGallery": true
+  },
+  {
+    "client": null,
+    "company": "FORTA Technology",
     "category": "AI",
     "year": "2026",
     "role": "Full Stack Developer",
