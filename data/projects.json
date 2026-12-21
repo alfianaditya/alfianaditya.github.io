@@ -2815,6 +2815,82 @@
   {
     "client": null,
     "company": "FORTA Technology",
+    "category": "Web Development",
+    "year": "2026",
+    "role": "Full Stack Developer",
+    "links": [],
+    "slug": "forta-lms",
+    "title": "Learning Management System (LMS)",
+    "taxonomy": {
+      "web": "business-systems"
+    },
+    "featured": false,
+    "order": 198,
+    "technologies": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "PostgreSQL",
+      "Prisma",
+      "Docker"
+    ],
+    "info": [
+      {
+        "label": "Status",
+        "value": "Release 1"
+      }
+    ],
+    "summary": "Online classes for Indonesian junior high, senior high and vocational schools, with assignments, timed quizzes and a map of who is falling behind.",
+    "overview": [
+      "Lessons are grouped by meeting, and a student opens the app to the next piece of work due. Teachers see what is waiting to be marked. The school office manages accounts, classes and subjects."
+    ],
+    "contributions": [
+      "Drew a class map that fills in as each student finishes materials, assignments and quizzes, sorted so those furthest behind come first.",
+      "Kept quiz answers safe when the connection drops. They stay on the screen and are sent again once it returns, and the time left comes from the server.",
+      "Shuffled questions and options for each student, and locked the questions in the database once someone has started.",
+      "Built marking with feedback, a return for revision, and a check that stops a teacher from marking a version the student has just replaced.",
+      "Calculated final marks from the weights and passing mark each teacher sets, with a download for Excel.",
+      "Added copying a meeting to another class, student import from CSV and a record of changed marks."
+    ],
+    "cover": {
+      "src": "media/projects/forta-lms/cover.webp",
+      "alt": "Student home with the next assignment due, later work and subjects in their own colours"
+    },
+    "gallery": [
+      {
+        "src": "media/projects/forta-lms/01.webp",
+        "alt": "Class map with one row per student, those furthest behind at the top"
+      },
+      {
+        "src": "media/projects/forta-lms/02.webp",
+        "alt": "Teacher home with work waiting for marks and students falling behind"
+      },
+      {
+        "src": "media/projects/forta-lms/03.webp",
+        "alt": "Subject page for a student, with meetings, a locked one and an open assignment"
+      },
+      {
+        "src": "media/projects/forta-lms/04.webp",
+        "alt": "Timed quiz question with the remaining time and saved answers"
+      },
+      {
+        "src": "media/projects/forta-lms/05.webp",
+        "alt": "Gradebook with assignment and quiz marks, the class average and final marks"
+      },
+      {
+        "src": "media/projects/forta-lms/06.webp",
+        "alt": "Marking an assignment, with the list of students who have and have not sent it"
+      },
+      {
+        "src": "media/projects/forta-lms/07.webp",
+        "alt": "Student home, a quiz during a lost connection and marks on a phone"
+      }
+    ],
+    "wideGallery": true
+  },
+  {
+    "client": null,
+    "company": "FORTA Technology",
     "category": "AI",
     "year": "2026",
     "role": "Full Stack Developer",
