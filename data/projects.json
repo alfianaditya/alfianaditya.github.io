@@ -2762,10 +2762,11 @@
     ],
     "contributions": [
       "Made the database refuse an open deal without a next contact, so recording a result always asks for the next date.",
-      "Built quotes with automatic numbering, discounts and VAT, ready to print or save as PDF. A sent quote is locked, and changes become a revision under the same number.",
+      "Built quotes with automatic numbering, discounts and VAT, ready to print or save as PDF. Sales can only give discounts up to the limit the manager sets. A sent quote is locked, and changes become a revision under the same number.",
       "Drew a contact line on every deal that shows the last 30 days of contact and the next scheduled one.",
       "Flagged a company name that another salesperson already holds while it is being typed, so two people do not approach the same customer.",
-      "Added reports on won and lost deals with their reasons, on-time follow-ups and results per salesperson, plus CSV export, Excel import, customer handover and an audit trail."
+      "Added reports on won and lost deals with their reasons, on-time follow-ups and results per salesperson, plus CSV export, Excel import, customer handover and an audit trail.",
+      "Added optional sign-in codes from an authenticator app and a 15-minute lock after five wrong attempts."
     ],
     "cover": {
       "src": "media/projects/forta-crm/cover.webp",
@@ -2778,14 +2779,34 @@
       },
       {
         "src": "media/projects/forta-crm/02.webp",
-        "alt": "Quote review with items and total before it is marked as sent"
+        "alt": "Deal screen with its contact line, history, quote and contact person"
       },
       {
         "src": "media/projects/forta-crm/03.webp",
-        "alt": "Manager report with won deals, on-time contact and open deals by stage"
+        "alt": "Recording the result of a call, with the next contact date in the same form"
       },
       {
         "src": "media/projects/forta-crm/04.webp",
+        "alt": "Quote review with items and total before it is marked as sent"
+      },
+      {
+        "src": "media/projects/forta-crm/05.webp",
+        "alt": "Customer list with contact person, salesperson and last contact date"
+      },
+      {
+        "src": "media/projects/forta-crm/06.webp",
+        "alt": "New deal form showing that a typed company is already held by another salesperson"
+      },
+      {
+        "src": "media/projects/forta-crm/07.webp",
+        "alt": "Manager report with won deals, on-time contact and open deals by stage"
+      },
+      {
+        "src": "media/projects/forta-crm/08.webp",
+        "alt": "Report by salesperson, with reasons for lost deals and where new deals came from"
+      },
+      {
+        "src": "media/projects/forta-crm/09.webp",
         "alt": "Today, deal board and deal screens on a phone"
       }
     ],
