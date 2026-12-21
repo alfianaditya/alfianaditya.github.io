@@ -2731,6 +2731,69 @@
   {
     "client": null,
     "company": "FORTA Technology",
+    "category": "Web Development",
+    "year": "2026",
+    "role": "Full Stack Developer",
+    "links": [],
+    "slug": "forta-crm",
+    "title": "Sales CRM",
+    "taxonomy": {
+      "web": "business-systems"
+    },
+    "featured": false,
+    "order": 197,
+    "technologies": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "PostgreSQL",
+      "Prisma",
+      "Docker"
+    ],
+    "info": [
+      {
+        "label": "Status",
+        "value": "Release 1"
+      }
+    ],
+    "summary": "A CRM for sales teams selling to companies, where every open deal has a next contact date and quotes are made in the same place.",
+    "overview": [
+      "Each morning a salesperson sees who to contact, most overdue first, with WhatsApp and call buttons. Sales see only their own customers. The manager sees everything and opens the reports and settings."
+    ],
+    "contributions": [
+      "Made the database refuse an open deal without a next contact, so recording a result always asks for the next date.",
+      "Built quotes with automatic numbering, discounts and VAT, ready to print or save as PDF. A sent quote is locked, and changes become a revision under the same number.",
+      "Drew a contact line on every deal that shows the last 30 days of contact and the next scheduled one.",
+      "Flagged a company name that another salesperson already holds while it is being typed, so two people do not approach the same customer.",
+      "Added reports on won and lost deals with their reasons, on-time follow-ups and results per salesperson, plus CSV export, Excel import, customer handover and an audit trail."
+    ],
+    "cover": {
+      "src": "media/projects/forta-crm/cover.webp",
+      "alt": "Today list with the most overdue customer first and a contact line for each deal"
+    },
+    "gallery": [
+      {
+        "src": "media/projects/forta-crm/01.webp",
+        "alt": "Deal board by stage with value and next contact on each card"
+      },
+      {
+        "src": "media/projects/forta-crm/02.webp",
+        "alt": "Quote review with items and total before it is marked as sent"
+      },
+      {
+        "src": "media/projects/forta-crm/03.webp",
+        "alt": "Manager report with won deals, on-time contact and open deals by stage"
+      },
+      {
+        "src": "media/projects/forta-crm/04.webp",
+        "alt": "Today, deal board and deal screens on a phone"
+      }
+    ],
+    "wideGallery": true
+  },
+  {
+    "client": null,
+    "company": "FORTA Technology",
     "category": "AI",
     "year": "2026",
     "role": "Full Stack Developer",
