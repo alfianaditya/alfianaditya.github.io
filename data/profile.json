@@ -102,6 +102,7 @@
     "legacyIds": {
       "industry": "xr"
     },
+    "deckOrder": ["games", "xr", "ai", "web"],
     "categories": [
       {
         "id": "games",
@@ -142,13 +143,7 @@
         "title": "XR & Simulation",
         "summary": "Digital Twins, VR training and a hardware driving simulator for PLN, PetroChina and Petrokimia.",
         "noun": "projects",
-        "showcase": [
-          "PLN",
-          "PetroChina",
-          "Petrokimia",
-          "Nusametal",
-          "AlamTri"
-        ],
+        "showcase": ["PLN", "PetroChina", "Petrokimia", "Nusametal", "AlamTri"],
         "cover": {
           "src": "media/projects/savior-vr-arecaverse/cover.webp",
           "alt": "Savior VR: Arecaverse valve interaction in VR"
@@ -209,12 +204,7 @@
         "title": "AI",
         "summary": "AI virtual assistants and gesture recognition: LISA for Unreal Engine 5, the ALICA interface and webcam hand tracking.",
         "noun": "projects",
-        "showcase": [
-          "BERT",
-          "DNN",
-          "Fuzzy Logic",
-          "Python"
-        ],
+        "showcase": ["BERT", "DNN", "Fuzzy Logic", "Python"],
         "cover": {
           "src": "media/projects/red-life-ai-virtual-assistant/cover.webp",
           "alt": "LISA, the AI assistant in REDLIFE, talking to the player in Unreal Engine 5"
