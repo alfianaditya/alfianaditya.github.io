@@ -147,15 +147,28 @@
       "Implemented asset relayouting."
     ],
     "technologies": ["Unity", "C#"],
-    "cover": null,
-    "gallery": [],
+    "cover": {
+      "src": "media/projects/digital-twin-pltu-labuan/cover.webp",
+      "alt": "3D model of the Labuan steam power plant with its main building, chimney and storage tanks"
+    },
+    "gallery": [
+      {
+        "src": "media/projects/digital-twin-pltu-labuan/01.webp",
+        "alt": "Electrical room with wall-mounted units and cabinets, and controls for roof, theme, device and path"
+      },
+      {
+        "src": "media/projects/digital-twin-pltu-labuan/02.webp",
+        "alt": "Loading screen of the PLTU Labuan Digital Twin"
+      }
+    ],
     "links": [],
     "info": [
       {
         "label": "Award",
         "value": "Top 3 Incubated Startup, PLN Startup Day"
       }
-    ]
+    ],
+    "wideGallery": true
   },
   {
     "slug": "digital-twin-petrokimia-gresik",
@@ -179,10 +192,19 @@
       "Implemented asset relayouting."
     ],
     "technologies": ["Unity", "C#"],
-    "cover": null,
-    "gallery": [],
+    "cover": {
+      "src": "media/projects/digital-twin-petrokimia-gresik/cover.webp",
+      "alt": "3D plant with cooling towers, storage tanks and building labels, and the material, environment and data controls"
+    },
+    "gallery": [
+      {
+        "src": "media/projects/digital-twin-petrokimia-gresik/01.webp",
+        "alt": "Loading screen of the Petrokimia Gresik Digital Twin"
+      }
+    ],
     "links": [],
-    "info": []
+    "info": [],
+    "wideGallery": true
   },
   {
     "slug": "red-life-ai-virtual-assistant",
@@ -282,14 +304,34 @@
     "role": "Unity Developer Intern",
     "featured": false,
     "order": 7,
-    "summary": "A Digital Twin application for PT AlamTri Resources Indonesia.",
-    "overview": ["A Digital Twin application developed for PT AlamTri Resources Indonesia."],
+    "summary": "A Unity Digital Twin of an open-pit mine for PT AlamTri Resources Indonesia, with live status for every unit in the fleet.",
+    "overview": [
+      "A Digital Twin application developed for PT AlamTri Resources Indonesia. The 3D mine shows where each hauler, loader and excavator is, next to a dashboard with active units, availability, utilization and total production.",
+      "Selecting a unit opens its data, such as engine temperature, fuel level, load weight and driver drowsiness. A drowsiness warning can be turned into a work order from the same screen."
+    ],
     "contributions": [],
     "technologies": ["Unity", "C#"],
-    "cover": null,
-    "gallery": [],
+    "cover": {
+      "src": "media/projects/digital-twin-alamtri-resources/cover.webp",
+      "alt": "3D open-pit mine with haul roads, heavy equipment and the fleet overview dashboard"
+    },
+    "gallery": [
+      {
+        "src": "media/projects/digital-twin-alamtri-resources/01.webp",
+        "alt": "Unit labels over the mine showing status, driver drowsiness and fuel level"
+      },
+      {
+        "src": "media/projects/digital-twin-alamtri-resources/02.webp",
+        "alt": "Drowsiness warning for hauler MTR-03 with the driver camera and live unit data"
+      },
+      {
+        "src": "media/projects/digital-twin-alamtri-resources/03.webp",
+        "alt": "Work order form for the drowsiness warning on hauler MTR-03"
+      }
+    ],
     "links": [],
-    "info": []
+    "info": [],
+    "wideGallery": true
   },
   {
     "slug": "digital-twin-molca-factory",
@@ -311,7 +353,10 @@
       "Implemented material and theme customization and asset relayouting."
     ],
     "technologies": ["Unity", "C#"],
-    "cover": null,
+    "cover": {
+      "src": "media/projects/digital-twin-molca-factory/cover.webp",
+      "alt": "3D factory site with production plant menu and live labels for packaging, warehouse and melting areas"
+    },
     "gallery": [],
     "links": [],
     "info": []
