@@ -275,15 +275,16 @@
     "role": "Unity Developer Intern",
     "featured": true,
     "order": 6,
-    "summary": "A Unity-based Digital Twin, later extended with research and prototyping of real-time API communication using Socket.IO.",
+    "summary": "A Unity-based Digital Twin where I prototyped asset relayouting first, then real-time API communication with Socket.IO.",
     "overview": [
-      "A Unity-based Digital Twin application developed for Nusametal Astra Otoparts.",
-      "In 2026, I researched and prototyped real-time API communication using Socket.IO for the same Digital Twin."
+      "A Digital Twin application developed for Nusametal Astra Otoparts. My first task was a relayouting prototype: objects are placed and rearranged on a grid.",
+      "In 2026 I moved on to real-time data, researching and prototyping how the Digital Twin receives it from an API through Socket.IO."
     ],
     "contributions": [
+      "Prototyped asset relayouting with grid-based object placement.",
+      "Researched and prototyped real-time API communication using Socket.IO.",
       "Implemented dynamic camera controls, object visibility and highlighting.",
-      "Implemented material and theme customization and asset relayouting.",
-      "Researched and prototyped real-time API communication using Socket.IO."
+      "Implemented material and theme customization."
     ],
     "technologies": ["Unity", "C#", "Socket.IO"],
     "cover": {
