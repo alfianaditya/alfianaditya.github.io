@@ -286,10 +286,19 @@
       "Researched and prototyped real-time API communication using Socket.IO."
     ],
     "technologies": ["Unity", "C#", "Socket.IO"],
-    "cover": null,
-    "gallery": [],
+    "cover": {
+      "src": "media/projects/digital-twin-nusametal-astra-otoparts/cover.webp",
+      "alt": "Object placement prototype with a green block being placed next to blocks on a flat area"
+    },
+    "gallery": [
+      {
+        "src": "media/projects/digital-twin-nusametal-astra-otoparts/01.webp",
+        "alt": "Unity editor with the placement scene from above and the grid system and placeable object scripts"
+      }
+    ],
     "links": [],
-    "info": []
+    "info": [],
+    "wideGallery": true
   },
   {
     "slug": "digital-twin-alamtri-resources",
