@@ -355,11 +355,17 @@
     "technologies": ["Unity", "C#"],
     "cover": {
       "src": "media/projects/digital-twin-molca-factory/cover.webp",
-      "alt": "3D factory site with production plant menu and live labels for packaging, warehouse and melting areas"
+      "alt": "Boiler area in the 3D factory with a panel for water level, oxygen, pressure, gas consumption and steam flow"
     },
-    "gallery": [],
+    "gallery": [
+      {
+        "src": "media/projects/digital-twin-molca-factory/01.webp",
+        "alt": "3D factory site with production plant menu and live labels for packaging, warehouse and melting areas"
+      }
+    ],
     "links": [],
-    "info": []
+    "info": [],
+    "wideGallery": true
   },
   {
     "slug": "alica-ai-virtual-assistant",
@@ -404,10 +410,19 @@
     ],
     "contributions": [],
     "technologies": ["Unity", "Virtual Reality"],
-    "cover": null,
-    "gallery": [],
+    "cover": {
+      "src": "media/projects/multiplayer-vr-prototype/cover.webp",
+      "alt": "Two Meta XR Simulator views side by side, each showing a blue cube and controllers in the same apartment"
+    },
+    "gallery": [
+      {
+        "src": "media/projects/multiplayer-vr-prototype/01.webp",
+        "alt": "Unity editor with hand tracking next to a grabbable cube and the Meta Building Blocks panel"
+      }
+    ],
     "links": [],
-    "info": []
+    "info": [],
+    "wideGallery": true
   },
   {
     "slug": "aventala-the-lost-tribe",
