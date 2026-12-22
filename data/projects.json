@@ -2061,9 +2061,29 @@
     "featured": false,
     "cover": {
       "src": "media/projects/ecosity-harvest-haven/cover.webp",
-      "alt": "ECOSITY main menu with the player standing in the greenhouse"
+      "alt": "ECOSITY main menu with the logo and the player standing in a living room"
     },
     "gallery": [
+      {
+        "src": "media/projects/ecosity-harvest-haven/08.webp",
+        "alt": "Shelves of eggplants, tomatoes, seed packs and trowels next to the planting pots"
+      },
+      {
+        "src": "media/projects/ecosity-harvest-haven/09.webp",
+        "alt": "Player holding a seed pack beside a tomato plant in a lit planting pot"
+      },
+      {
+        "src": "media/projects/ecosity-harvest-haven/10.webp",
+        "alt": "In-game phone open during the Find Seed task, with a quest giver outside the greenhouse"
+      },
+      {
+        "src": "media/projects/ecosity-harvest-haven/11.webp",
+        "alt": "In-game phone with shops, garden controller and storage monitor"
+      },
+      {
+        "src": "media/projects/ecosity-harvest-haven/12.webp",
+        "alt": "Early test level with seed packs to pick up and hearts for health"
+      },
       {
         "src": "media/projects/ecosity-harvest-haven/01.webp",
         "alt": "Task list for buying and planting tomato seeds"
@@ -2071,10 +2091,6 @@
       {
         "src": "media/projects/ecosity-harvest-haven/02.webp",
         "alt": "Prof. Jaris explaining automatic watering and fertilizing"
-      },
-      {
-        "src": "media/projects/ecosity-harvest-haven/03.webp",
-        "alt": "In-game phone with shops, garden controller and storage monitor"
       },
       {
         "src": "media/projects/ecosity-harvest-haven/04.webp",
@@ -2087,10 +2103,6 @@
       {
         "src": "media/projects/ecosity-harvest-haven/06.webp",
         "alt": "Inventory with seeds, saplings, materials, yields and furniture"
-      },
-      {
-        "src": "media/projects/ecosity-harvest-haven/07.webp",
-        "alt": "Greenhouse view with the time of day, currency and collected items"
       }
     ],
     "links": [],
