@@ -3002,15 +3002,24 @@
     ],
     "summary": "Lets a developer hand a GitHub issue to a coding agent from Discord and review the result before it becomes a pull request.",
     "overview": [
-      "A Discord bot passes the job to a local agent, which runs Claude Code in its own Git worktree under a separate Windows account. Nothing reaches GitHub until the developer presses Create PR."
+      "A Discord bot passes the job to a local agent, which runs Claude Code in its own Git worktree. The diff, run log and test results come back to the same Discord channel. Nothing reaches GitHub until the developer presses Create PR."
     ],
     "contributions": [
       "Built the Discord bot, job states and the API between the server and the local agent.",
       "Kept tokens out of command lines, logs and the coding agent’s environment.",
       "Committed only the files staged at review, so the pushed change matches the approved diff."
     ],
-    "cover": null,
-    "gallery": []
+    "cover": {
+      "src": "media/projects/forta-fia/cover.webp",
+      "alt": "Discord messages from FIA as an issue goes from queued to running to review, with the changed files and diff"
+    },
+    "gallery": [
+      {
+        "src": "media/projects/forta-fia/01.webp",
+        "alt": "Files attached for review in Discord: the diff, the run log and the passing test results"
+      }
+    ],
+    "wideGallery": true
   },
   {
     "slug": "cafe-pos",
