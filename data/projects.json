@@ -1056,6 +1056,10 @@
       {
         "label": "Context",
         "value": "Game jam (ITB)"
+      },
+      {
+        "label": "Award",
+        "value": "Best Graphic"
       }
     ],
     "contributionIntro": "As a programmer, I developed the main game mechanics and created an item pickup system prototype. Although I had experience with similar mechanics, integrating items with the UI presented challenges. Through experimentation, I implemented a Movement mechanic for player controls, an Interaction system for picking up items, and a Detection System to manage the UI Memory configuration, allowing players to track whether a memory has been used to transform the Mixsuwe shop back to its original form."

@@ -50,6 +50,26 @@
     "project": "project-white"
   },
   {
+    "id": "itb-gamejam-2023",
+    "type": "award",
+    "recipient": "team",
+    "title": "Best Graphic - ITB Game Jam",
+    "issuer": "ITB",
+    "year": "2023",
+    "role": "Programmer on the MEMEMORY team",
+    "project": "mememory"
+  },
+  {
+    "id": "pens-gamejam-2023",
+    "type": "award",
+    "recipient": "team",
+    "title": "1st Place - Best Fun Game, PENS Internal GameJam",
+    "issuer": "GADAS × GameTech PENS",
+    "year": "2023",
+    "role": "Programmer on the YUFO team",
+    "project": "yufo-new-planet"
+  },
+  {
     "id": "gpa-2024",
     "type": "certification",
     "title": "Google Play Store Listing Certificate",
