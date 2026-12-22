@@ -386,10 +386,19 @@
     ],
     "contributions": ["Developed the user interface for ALICA."],
     "technologies": ["Unity"],
-    "cover": null,
-    "gallery": [],
+    "cover": {
+      "src": "media/projects/alica-ai-virtual-assistant/cover.webp",
+      "alt": "ALICA, a 3D assistant, next to her chat panel with text and microphone input"
+    },
+    "gallery": [
+      {
+        "src": "media/projects/alica-ai-virtual-assistant/01.webp",
+        "alt": "ALICA chat next to a calculator for profit, revenue and return on capital from shopfloor and finance data"
+      }
+    ],
     "links": [],
-    "info": []
+    "info": [],
+    "wideGallery": true
   },
   {
     "slug": "multiplayer-vr-prototype",
