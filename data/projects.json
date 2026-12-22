@@ -14,7 +14,8 @@
     "order": 1,
     "summary": "A hardware-integrated driving simulator for safety training, built in Unity with Moza steering wheel, pedals, gear shifter and handbrake input.",
     "overview": [
-      "A Safety Driving Simulator developed for PetroChina International Jabung, integrating a Moza steering wheel, pedals, gear shifter, handbrake and other hardware inputs."
+      "A Safety Driving Simulator developed for PetroChina International Jabung, integrating a Moza steering wheel, pedals, gear shifter, handbrake and other hardware inputs.",
+      "Trainees pick a scenario, walk around the vehicle to check it, then drive the route. Violations such as a missed turn signal or hard braking are recorded as they happen, and the report scores each activity."
     ],
     "contributions": [
       "Integrated Moza steering wheel, pedals, gear shifter, handbrake and other hardware inputs.",
@@ -24,16 +25,53 @@
       "Implemented NPC traffic.",
       "Developed a driver logbook."
     ],
-    "technologies": [
-      "Unity",
-      "C#",
-      "Moza Racing Hardware"
+    "technologies": ["Unity", "C#", "Moza Racing Hardware"],
+    "cover": {
+      "src": "media/projects/safety-driving-simulator-petrochina/cover.webp",
+      "alt": "Driving rig with a Moza steering wheel and three screens showing the sign-in page"
+    },
+    "gallery": [
+      {
+        "src": "media/projects/safety-driving-simulator-petrochina/01.webp",
+        "alt": "Driver view in the rain with a warning that the turn signal was not used"
+      },
+      {
+        "src": "media/projects/safety-driving-simulator-petrochina/02.webp",
+        "alt": "Scenario page for vacuum truck loading with objectives, hazards and evaluation metrics"
+      },
+      {
+        "src": "media/projects/safety-driving-simulator-petrochina/03.webp",
+        "alt": "360-degree walk-around check of the vehicle before driving"
+      },
+      {
+        "src": "media/projects/safety-driving-simulator-petrochina/04.webp",
+        "alt": "Failed scenario with violations, score, duration and the task list"
+      },
+      {
+        "src": "media/projects/safety-driving-simulator-petrochina/05.webp",
+        "alt": "Report with duration and score per activity, and the violations recorded in a step"
+      },
+      {
+        "src": "media/projects/safety-driving-simulator-petrochina/06.webp",
+        "alt": "Hand on the gear shifter of the driving rig"
+      },
+      {
+        "src": "media/projects/safety-driving-simulator-petrochina/07.webp",
+        "alt": "Pedal input check with the clutch pressed"
+      },
+      {
+        "src": "media/projects/safety-driving-simulator-petrochina/08.webp",
+        "alt": "Stalk input check showing wiper, beam and turn signal states"
+      },
+      {
+        "src": "media/projects/safety-driving-simulator-petrochina/09.webp",
+        "alt": "Ignition key input check with the key turned to Start"
+      }
     ],
-    "cover": null,
-    "gallery": [],
     "links": [],
     "info": [],
-    "size": "wide"
+    "size": "wide",
+    "wideGallery": true
   },
   {
     "slug": "savior-vr-arecaverse",
@@ -56,11 +94,7 @@
       "Implemented interactive equipment workflows, including grab, hose and valve interactions.",
       "Developed activity validation and progression logic to evaluate correct and incorrect procedures during training."
     ],
-    "technologies": [
-      "Unity",
-      "C#",
-      "Virtual Reality"
-    ],
+    "technologies": ["Unity", "C#", "Virtual Reality"],
     "cover": {
       "src": "media/projects/savior-vr-arecaverse/cover.webp",
       "alt": "Savior VR: Arecaverse - VR hands turning a highlighted valve wheel during a safety procedure"
@@ -105,19 +139,14 @@
     "featured": true,
     "order": 3,
     "summary": "A Unity-based Digital Twin application for PLN's Labuan steam power plant.",
-    "overview": [
-      "A Unity-based Digital Twin application developed for PLN PLTU Labuan."
-    ],
+    "overview": ["A Unity-based Digital Twin application developed for PLN PLTU Labuan."],
     "contributions": [
       "Implemented dynamic camera controls.",
       "Implemented object visibility and highlighting.",
       "Implemented material and theme customization.",
       "Implemented asset relayouting."
     ],
-    "technologies": [
-      "Unity",
-      "C#"
-    ],
+    "technologies": ["Unity", "C#"],
     "cover": null,
     "gallery": [],
     "links": [],
@@ -142,19 +171,14 @@
     "featured": true,
     "order": 4,
     "summary": "A Unity-based Digital Twin application for Petrokimia Gresik.",
-    "overview": [
-      "A Unity-based Digital Twin application developed for Petrokimia Gresik."
-    ],
+    "overview": ["A Unity-based Digital Twin application developed for Petrokimia Gresik."],
     "contributions": [
       "Implemented dynamic camera controls.",
       "Implemented object visibility and highlighting.",
       "Implemented material and theme customization.",
       "Implemented asset relayouting."
     ],
-    "technologies": [
-      "Unity",
-      "C#"
-    ],
+    "technologies": ["Unity", "C#"],
     "cover": null,
     "gallery": [],
     "links": [],
@@ -239,11 +263,7 @@
       "Implemented material and theme customization and asset relayouting.",
       "Researched and prototyped real-time API communication using Socket.IO."
     ],
-    "technologies": [
-      "Unity",
-      "C#",
-      "Socket.IO"
-    ],
+    "technologies": ["Unity", "C#", "Socket.IO"],
     "cover": null,
     "gallery": [],
     "links": [],
@@ -263,14 +283,9 @@
     "featured": false,
     "order": 7,
     "summary": "A Digital Twin application for PT AlamTri Resources Indonesia.",
-    "overview": [
-      "A Digital Twin application developed for PT AlamTri Resources Indonesia."
-    ],
+    "overview": ["A Digital Twin application developed for PT AlamTri Resources Indonesia."],
     "contributions": [],
-    "technologies": [
-      "Unity",
-      "C#"
-    ],
+    "technologies": ["Unity", "C#"],
     "cover": null,
     "gallery": [],
     "links": [],
@@ -290,17 +305,12 @@
     "featured": false,
     "order": 8,
     "summary": "A Unity-based Digital Twin application for Molca Factory.",
-    "overview": [
-      "A Unity-based Digital Twin application developed for Molca Factory."
-    ],
+    "overview": ["A Unity-based Digital Twin application developed for Molca Factory."],
     "contributions": [
       "Implemented dynamic camera controls, object visibility and highlighting.",
       "Implemented material and theme customization and asset relayouting."
     ],
-    "technologies": [
-      "Unity",
-      "C#"
-    ],
+    "technologies": ["Unity", "C#"],
     "cover": null,
     "gallery": [],
     "links": [],
@@ -323,12 +333,8 @@
     "overview": [
       "ALICA is an AI Virtual Assistant integrated into the ROCE Calculator. I developed its user interface."
     ],
-    "contributions": [
-      "Developed the user interface for ALICA."
-    ],
-    "technologies": [
-      "Unity"
-    ],
+    "contributions": ["Developed the user interface for ALICA."],
+    "technologies": ["Unity"],
     "cover": null,
     "gallery": [],
     "links": [],
@@ -352,10 +358,7 @@
       "A multiplayer VR prototype built in Unity, to which I contributed during my internship."
     ],
     "contributions": [],
-    "technologies": [
-      "Unity",
-      "Virtual Reality"
-    ],
+    "technologies": ["Unity", "Virtual Reality"],
     "cover": null,
     "gallery": [],
     "links": [],
@@ -386,10 +389,7 @@
       "Developed character interactions.",
       "Integrated character animations with gameplay mechanics to support responsive player controls."
     ],
-    "technologies": [
-      "Unity",
-      "C#"
-    ],
+    "technologies": ["Unity", "C#"],
     "cover": {
       "src": "media/projects/aventala-the-lost-tribe/02.webp",
       "alt": "Aventala: The Lost Tribe title artwork"
@@ -449,11 +449,7 @@
       "Implemented healing mechanics and player-status UI.",
       "Implemented story and objective dialogue presentation."
     ],
-    "technologies": [
-      "Unity",
-      "C#",
-      "Android"
-    ],
+    "technologies": ["Unity", "C#", "Android"],
     "cover": {
       "src": "media/projects/fairy-tale-return-of-heroes/02.webp",
       "alt": "Fairy Tale: Return of Heroes title screen"
@@ -554,9 +550,7 @@
       "Quest System - Provides objectives and rewards for players.",
       "Tutorial System - Guides players through the game's mechanics."
     ],
-    "technologies": [
-      "Unreal Engine"
-    ],
+    "technologies": ["Unreal Engine"],
     "cover": {
       "src": "media/projects/ecosity-new-dawn-on-mars/cover.webp",
       "alt": "ECOSITY: New Dawn on Mars cover"
@@ -668,11 +662,7 @@
       "Pick-Up Mechanic - Allows players to grab and move objects in the game, such as documents or artifacts that provide context about Kadet Soewoko's heroism.",
       "Movement System - Designed to let players explore the environment smoothly and comfortably in VR, including teleportation and smooth locomotion options."
     ],
-    "technologies": [
-      "Unity",
-      "C#",
-      "Virtual Reality"
-    ],
+    "technologies": ["Unity", "C#", "Virtual Reality"],
     "cover": {
       "src": "media/projects/kadet-soewoko-vr/cover.webp",
       "alt": "Kadet Soewoko VR cover"
@@ -740,11 +730,7 @@
       "Encyclopedia System - Provides information on mushrooms, including their Latin names and habitats.",
       "AI Enemy Behavior - Controls enemy movement and attack patterns."
     ],
-    "technologies": [
-      "Unity",
-      "C#",
-      "Android"
-    ],
+    "technologies": ["Unity", "C#", "Android"],
     "cover": {
       "src": "media/projects/finding-fungus/cover.webp",
       "alt": "Finding Fungus: The Magical Mushroom cover"
@@ -850,10 +836,7 @@
       "Damage System - Reduces building health upon missile impact using Unity Tags.",
       "Score System - Tracks and displays points for each building destroyed."
     ],
-    "technologies": [
-      "Unity",
-      "C#"
-    ],
+    "technologies": ["Unity", "C#"],
     "cover": {
       "src": "media/projects/yufo-new-planet/cover.webp",
       "alt": "YUFO: New Planet cover"
@@ -928,10 +911,7 @@
       "Watering Mechanic - Enables players to water plants, with animated visuals of water splashing from a teapot for enhanced interaction.",
       "Rubbing Mechanic - Involves rubbing a piece of paper to reveal a hidden image of a flower, adding an engaging, interactive element."
     ],
-    "technologies": [
-      "Unity",
-      "C#"
-    ],
+    "technologies": ["Unity", "C#"],
     "cover": {
       "src": "media/projects/project-white/cover.webp",
       "alt": "Project White cover"
@@ -1008,10 +988,7 @@
       "Detection System - Tracks Mixsuwe shop with mini map and memory progres item.",
       "Memory Placement Mechanic - Enables players to place memory pieces in the Mixsuwe shop to make Mixsuwe shop back to normal."
     ],
-    "technologies": [
-      "Unity",
-      "C#"
-    ],
+    "technologies": ["Unity", "C#"],
     "cover": {
       "src": "media/projects/mememory/cover.webp",
       "alt": "MEMEMORY cover"
@@ -1088,10 +1065,7 @@
       "Enemy Plane Spawning and Missile Attack - Spawns enemy planes in unique patterns, each capable of firing missiles at the player's jet to increase difficulty.",
       "UI Navigation - Includes start screen, main menu, loading screen, name entry, and scoreboard to guide players through the game interface."
     ],
-    "technologies": [
-      "Unity",
-      "C#"
-    ],
+    "technologies": ["Unity", "C#"],
     "cover": {
       "src": "media/projects/space-301/cover.webp",
       "alt": "SPACE-301 cover"
@@ -1163,10 +1137,7 @@
       "Obstacle Placement - Track obstacles designed to increase the game’s challenge.",
       "UI Navigation System - Includes loading screens, main menu, and map selection options."
     ],
-    "technologies": [
-      "Unity",
-      "C#"
-    ],
+    "technologies": ["Unity", "C#"],
     "cover": {
       "src": "media/projects/lontong-balap/cover.webp",
       "alt": "Lontong Balap cover"
@@ -1244,10 +1215,7 @@
       "Ghost AI System - Ghosts can chase and attack the player based on proximity.",
       "Damage and Blood System - Applies damage to ghosts and displays UI death for the player."
     ],
-    "technologies": [
-      "Unity",
-      "C#"
-    ],
+    "technologies": ["Unity", "C#"],
     "cover": {
       "src": "media/projects/sesat-tersesat/cover.webp",
       "alt": "SESAT: Tersesat Ohhh Tersesat cover"
@@ -1314,10 +1282,7 @@
       "Level Terrain - Designed and implemented terrain for levels 1, 2, and 3.",
       "Line Trace System - Determines the direction of the ball before hitting."
     ],
-    "technologies": [
-      "Unity",
-      "C#"
-    ],
+    "technologies": ["Unity", "C#"],
     "cover": {
       "src": "media/projects/pentol-golf/cover.webp",
       "alt": "Pentol Golf cover"
@@ -1383,9 +1348,7 @@
     "contributions": [
       "Trailer Animation - I animated the Gerilya trailer in Unity, highlighting money, cards, and the territorial struggle."
     ],
-    "technologies": [
-      "Unity"
-    ],
+    "technologies": ["Unity"],
     "cover": {
       "src": "media/projects/gerilya-dominate-nusantara/cover.webp",
       "alt": "Gerilya: Dominate Nusantara cover"
@@ -1520,9 +1483,7 @@
     },
     "gallery": [],
     "contributions": [],
-    "technologies": [
-      "Vue.js"
-    ],
+    "technologies": ["Vue.js"],
     "order": 204,
     "year": "2022-2023",
     "role": "Frontend Developer",
@@ -1554,9 +1515,7 @@
     },
     "gallery": [],
     "contributions": [],
-    "technologies": [
-      "Vue.js"
-    ],
+    "technologies": ["Vue.js"],
     "order": 205,
     "year": "2022-2023",
     "role": "Frontend Developer",
@@ -1588,9 +1547,7 @@
     },
     "gallery": [],
     "contributions": [],
-    "technologies": [
-      "React"
-    ],
+    "technologies": ["React"],
     "order": 206,
     "year": "2022-2023",
     "role": "Frontend Developer",
@@ -1627,9 +1584,7 @@
       }
     ],
     "contributions": [],
-    "technologies": [
-      "Laravel"
-    ],
+    "technologies": ["Laravel"],
     "order": 207,
     "year": "2021-2022",
     "role": "Full Stack Developer",
@@ -1661,9 +1616,7 @@
     },
     "gallery": [],
     "contributions": [],
-    "technologies": [
-      "Laravel"
-    ],
+    "technologies": ["Laravel"],
     "order": 208,
     "year": "2021-2022",
     "role": "Full Stack Developer",
@@ -1700,9 +1653,7 @@
       }
     ],
     "contributions": [],
-    "technologies": [
-      "CodeIgniter"
-    ],
+    "technologies": ["CodeIgniter"],
     "order": 209,
     "year": "2021-2022",
     "role": "Full Stack Developer",
@@ -1734,9 +1685,7 @@
     },
     "gallery": [],
     "contributions": [],
-    "technologies": [
-      "Laravel"
-    ],
+    "technologies": ["Laravel"],
     "order": 210,
     "year": "2021-2022",
     "role": "Full Stack Developer",
@@ -1768,11 +1717,7 @@
     },
     "gallery": [],
     "contributions": [],
-    "technologies": [
-      "HTML",
-      "CSS",
-      "JavaScript"
-    ],
+    "technologies": ["HTML", "CSS", "JavaScript"],
     "order": 211,
     "year": "2021-2022",
     "role": "Web Developer",
@@ -1804,11 +1749,7 @@
     },
     "gallery": [],
     "contributions": [],
-    "technologies": [
-      "HTML",
-      "CSS",
-      "JavaScript"
-    ],
+    "technologies": ["HTML", "CSS", "JavaScript"],
     "order": 212,
     "year": "2021-2022",
     "role": "Web Developer",
@@ -1840,9 +1781,7 @@
     },
     "gallery": [],
     "contributions": [],
-    "technologies": [
-      "Django"
-    ],
+    "technologies": ["Django"],
     "order": 213,
     "year": "2020",
     "role": "Full Stack Developer Intern",
@@ -1874,9 +1813,7 @@
     },
     "gallery": [],
     "contributions": [],
-    "technologies": [
-      "Django"
-    ],
+    "technologies": ["Django"],
     "order": 214,
     "year": "2020",
     "role": "Full Stack Developer Intern",
@@ -1987,10 +1924,7 @@
       "UI System - Displays bridge construction progress and inventory.",
       "Win/Lose Conditions - Defines the objectives for winning (reaching the other island) and losing (time running out or water rising) with a UI panel."
     ],
-    "technologies": [
-      "Roblox Studio",
-      "Lua"
-    ],
+    "technologies": ["Roblox Studio", "Lua"],
     "cover": {
       "src": "media/projects/bridge-simulator/cover.webp",
       "alt": "Bridge Simulator title screen"
@@ -2109,10 +2043,7 @@
       "Implemented resource management mechanics for energy and water to support gardening and other gameplay activities.",
       "Developed time and day-night cycles, movement, and UI systems, including settings and tutorials."
     ],
-    "technologies": [
-      "Unreal Engine",
-      "Unreal Engine Blueprint"
-    ],
+    "technologies": ["Unreal Engine", "Unreal Engine Blueprint"],
     "wideGallery": true
   },
   {
@@ -2195,11 +2126,7 @@
       "Developed a head protection simulation demonstrating the importance of safety helmets against falling objects.",
       "Implemented forklift safety area procedures to ensure clear operating lanes and prevent workplace accidents."
     ],
-    "technologies": [
-      "Unity",
-      "C#",
-      "Virtual Reality"
-    ],
+    "technologies": ["Unity", "C#", "Virtual Reality"],
     "wideGallery": true
   },
   {
@@ -2237,11 +2164,7 @@
       "Integrated MediaPipe hand tracking to recognize Rock, Paper, and Scissors gestures through webcam input.",
       "Implemented scoring, combo, and visual feedback systems to support real-time player interaction and immersive gameplay."
     ],
-    "technologies": [
-      "Unity",
-      "C#",
-      "MediaPipe"
-    ]
+    "technologies": ["Unity", "C#", "MediaPipe"]
   },
   {
     "client": null,
@@ -2343,9 +2266,7 @@
       "The in-game AI assistant, LISA, is shown as its own project in the AI category."
     ],
     "contributions": [],
-    "technologies": [
-      "Unreal Engine 5"
-    ],
+    "technologies": ["Unreal Engine 5"],
     "wideGallery": true
   },
   {
@@ -2378,14 +2299,8 @@
     "overview": [
       "A mobile version of the Kadet Soewoko experience about the national hero Kadet Soewoko, made as part of the same lecturer research project as the VR version."
     ],
-    "contributions": [
-      "Ported the Kadet Soewoko experience to mobile."
-    ],
-    "technologies": [
-      "Unity",
-      "C#",
-      "Android"
-    ]
+    "contributions": ["Ported the Kadet Soewoko experience to mobile."],
+    "technologies": ["Unity", "C#", "Android"]
   },
   {
     "client": null,
@@ -2466,14 +2381,7 @@
     },
     "featured": true,
     "order": 191,
-    "technologies": [
-      "Next.js",
-      "React",
-      "TypeScript",
-      "PostgreSQL",
-      "Prisma",
-      "Docker"
-    ],
+    "technologies": ["Next.js", "React", "TypeScript", "PostgreSQL", "Prisma", "Docker"],
     "info": [
       {
         "label": "Status",
@@ -2523,14 +2431,7 @@
     },
     "featured": true,
     "order": 192,
-    "technologies": [
-      "Next.js",
-      "React",
-      "TypeScript",
-      "PostgreSQL",
-      "Prisma",
-      "Docker"
-    ],
+    "technologies": ["Next.js", "React", "TypeScript", "PostgreSQL", "Prisma", "Docker"],
     "info": [
       {
         "label": "Status",
@@ -2580,14 +2481,7 @@
     },
     "featured": true,
     "order": 193,
-    "technologies": [
-      "Next.js",
-      "React",
-      "TypeScript",
-      "PostgreSQL",
-      "Prisma",
-      "Tailwind CSS"
-    ],
+    "technologies": ["Next.js", "React", "TypeScript", "PostgreSQL", "Prisma", "Tailwind CSS"],
     "info": [
       {
         "label": "Status",
@@ -2636,14 +2530,7 @@
     },
     "featured": true,
     "order": 194,
-    "technologies": [
-      "Next.js",
-      "React",
-      "TypeScript",
-      "Supabase",
-      "PostgreSQL",
-      "Tailwind CSS"
-    ],
+    "technologies": ["Next.js", "React", "TypeScript", "Supabase", "PostgreSQL", "Tailwind CSS"],
     "info": [
       {
         "label": "Status",
@@ -2693,14 +2580,7 @@
     },
     "featured": false,
     "order": 195,
-    "technologies": [
-      "Next.js",
-      "React",
-      "TypeScript",
-      "PostgreSQL",
-      "Prisma",
-      "Docker"
-    ],
+    "technologies": ["Next.js", "React", "TypeScript", "PostgreSQL", "Prisma", "Docker"],
     "info": [
       {
         "label": "Status",
@@ -2750,14 +2630,7 @@
     },
     "featured": false,
     "order": 197,
-    "technologies": [
-      "Next.js",
-      "React",
-      "TypeScript",
-      "PostgreSQL",
-      "Prisma",
-      "Docker"
-    ],
+    "technologies": ["Next.js", "React", "TypeScript", "PostgreSQL", "Prisma", "Docker"],
     "info": [
       {
         "label": "Status",
@@ -2834,14 +2707,7 @@
     },
     "featured": false,
     "order": 198,
-    "technologies": [
-      "Next.js",
-      "React",
-      "TypeScript",
-      "PostgreSQL",
-      "Prisma",
-      "Docker"
-    ],
+    "technologies": ["Next.js", "React", "TypeScript", "PostgreSQL", "Prisma", "Docker"],
     "info": [
       {
         "label": "Status",
@@ -2910,14 +2776,7 @@
     },
     "featured": false,
     "order": 199,
-    "technologies": [
-      "Next.js",
-      "React",
-      "TypeScript",
-      "PostgreSQL",
-      "Prisma",
-      "Docker"
-    ],
+    "technologies": ["Next.js", "React", "TypeScript", "PostgreSQL", "Prisma", "Docker"],
     "info": [
       {
         "label": "Status",
@@ -2986,14 +2845,7 @@
     },
     "featured": false,
     "order": 199,
-    "technologies": [
-      "Next.js",
-      "React",
-      "TypeScript",
-      "PostgreSQL",
-      "Prisma",
-      "Docker"
-    ],
+    "technologies": ["Next.js", "React", "TypeScript", "PostgreSQL", "Prisma", "Docker"],
     "info": [
       {
         "label": "Status",
@@ -3062,14 +2914,7 @@
     },
     "featured": false,
     "order": 27,
-    "technologies": [
-      "TypeScript",
-      "Node.js",
-      "Claude Code",
-      "Discord API",
-      "GitHub API",
-      "SQLite"
-    ],
+    "technologies": ["TypeScript", "Node.js", "Claude Code", "Discord API", "GitHub API", "SQLite"],
     "info": [
       {
         "label": "Status",
@@ -3181,14 +3026,7 @@
       "Recalculated every total on the server and rejected transactions that do not match.",
       "Required a supervisor PIN for cancellations, refunds and large discounts."
     ],
-    "technologies": [
-      "Next.js",
-      "React",
-      "TypeScript",
-      "PostgreSQL",
-      "Prisma",
-      "Docker"
-    ],
+    "technologies": ["Next.js", "React", "TypeScript", "PostgreSQL", "Prisma", "Docker"],
     "order": 196,
     "year": "2026",
     "role": "Full Stack Developer",
