@@ -2332,7 +2332,7 @@
     "info": [
       {
         "label": "Team",
-        "value": "3 people"
+        "value": "9 people"
       },
       {
         "label": "AI assistant",
@@ -2350,12 +2350,12 @@
       "games": "pc"
     },
     "year": "2025-2026",
-    "role": "Unreal Engine Developer",
+    "role": "Lead Programmer",
     "order": 25,
     "summary": "Stranded on an abandoned Mars, the player must manage dwindling oxygen and other survival needs while searching for a satellite signal to get home.",
     "overview": [
       "The last human settlers have left Mars. Stranded on the planet, the player must find a signal, make contact with a satellite and find a way back to Earth.",
-      "Our three-person team built the prototype in Unreal Engine 5 between January 2025 and June 2026. I developed the core survival systems and LISA, the voice assistant featured in the AI section of this portfolio."
+      "From January 2025 to June 2026, I served as Lead Programmer on a nine-person team building the prototype in Unreal Engine 5. I developed the core survival systems and LISA, the voice assistant featured in the AI section of this portfolio."
     ],
     "contributions": [
       "Implemented player movement and tracked five survival stats: health, oxygen, stamina, hunger and thirst.",
