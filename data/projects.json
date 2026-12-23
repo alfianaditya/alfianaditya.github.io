@@ -3192,7 +3192,12 @@
       }
     ],
     "wideGallery": true,
-    "links": [],
+    "links": [
+      {
+        "label": "Play RobotEdu on Unity Play",
+        "url": "https://play.unity.com/en/games/5a53d5a7-abf9-4d77-8da8-447d653079e5/robot-education"
+      }
+    ],
     "info": [
       {
         "label": "Genre",
