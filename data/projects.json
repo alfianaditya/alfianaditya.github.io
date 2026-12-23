@@ -3144,5 +3144,68 @@
     "overview": [
       "Covers orders, payments, bar and kitchen screens, shifts, menu and sales reports. Each café runs its own installation."
     ]
+  },
+  {
+    "slug": "robot-edu",
+    "title": "RobotEdu",
+    "client": null,
+    "company": null,
+    "category": "Game Development",
+    "taxonomy": {
+      "games": "pc"
+    },
+    "year": "2026",
+    "role": "Unity Developer",
+    "featured": false,
+    "order": 28,
+    "summary": "A 3D puzzle game that teaches sequencing, loops and conditional logic by asking players to program a robot to reach a green tile.",
+    "overview": [
+      "Players choose commands from an Indonesian-language toolbar to build a program in the Programku panel. When they press Jalankan, the robot follows the list one block at a time. A yellow highlight connects each instruction to the movement on the board.",
+      "Level 1 (Sequence) gives players ten slots to plan a route. Turning changes the direction the robot faces without moving it. One solution is to move twice, turn right, then move twice more.",
+      "Level 2 (Loop) cuts the budget to three blocks. The robot needs six steps and a turn, so players use Maju 3x on each side of the corner with a right turn in between.",
+      "Level 3 (Conditional) removes the turn buttons. Within eight slots, players combine Maju with Cek Depan, which turns the robot right if a wall blocks its path and moves it forward otherwise."
+    ],
+    "contributions": [
+      "Built a grid system that reads text maps to place floors, walls, the robot and the goal. Each level sets its own starting direction, command limit and available blocks.",
+      "Created a color-coded program editor with a live block counter, undo, clear and restart controls.",
+      "Used Unity coroutines to animate movement and turns in sync with the active command. A step counter shows progress within each three-step loop.",
+      "Added feedback for collisions and incomplete routes. The editor marks the failed command so players can revise their program and try again."
+    ],
+    "technologies": [
+      "Unity 6",
+      "C#",
+      "Unity UI",
+      "Coroutines"
+    ],
+    "cover": {
+      "src": "media/projects/robot-edu/sequence.png",
+      "alt": "Sequence level with the second of five commands highlighted as the robot moves toward the corner."
+    },
+    "gallery": [
+      {
+        "src": "media/projects/robot-edu/loop.png",
+        "alt": "Loop level with two Maju 3x blocks and a right turn filling all three slots."
+      },
+      {
+        "src": "media/projects/robot-edu/conditional.png",
+        "alt": "Conditional level with Cek Depan highlighted and a message explaining why the robot turns right."
+      }
+    ],
+    "wideGallery": true,
+    "links": [],
+    "info": [
+      {
+        "label": "Genre",
+        "value": "Educational puzzle"
+      },
+      {
+        "label": "Levels",
+        "value": "3"
+      },
+      {
+        "label": "Language",
+        "value": "Indonesian"
+      }
+    ]
   }
 ]
