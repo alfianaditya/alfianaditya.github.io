@@ -219,16 +219,17 @@
     "role": "AI Software Developer · Final Project",
     "featured": true,
     "order": 5,
-    "summary": "LISA, the AI assistant for the survival game REDLIFE: a hybrid cloud-local assistant for Unreal Engine 5 combining BERT, a Deep Neural Network and Fuzzy Logic.",
+    "summary": "LISA listens to spoken questions in REDLIFE and uses the player's survival stats to give advice through on-screen text and speech.",
     "overview": [
-      "LISA is a Hybrid Cloud-Local AI Virtual Assistant developed as my final project at PENS for REDLIFE: Survival on Mars, using BERT, a Deep Neural Network (DNN) and Fuzzy Logic.",
-      "It gives the player contextual assistance during the survival game."
+      "I developed LISA as my final project at PENS for REDLIFE: Survival on Mars. The hybrid cloud-local assistant connects Unreal Engine 5 to a Python server through a REST API.",
+      "LISA considers two things before answering: what the player is asking and how the character is doing. It processes speech and survival stats separately, then uses fuzzy logic to decide what guidance to give."
     ],
     "contributions": [
-      "Developed an AI-powered virtual assistant in Unreal Engine 5 to provide contextual gameplay assistance in a survival game.",
-      "Implemented BERT-based intent classification to identify player requests and a Deep Neural Network (DNN) to classify player status.",
-      "Integrated AI decision logic to deliver relevant assistance based on player conditions and gameplay context.",
-      "Built REST API integration between Unreal Engine 5 and a Python server."
+      "Converted spoken questions into text using speech-to-text (STT) and passed the transcript to BERT to classify the player's intent.",
+      "Fed health, oxygen, stamina, hunger and thirst values into a deep neural network (DNN) to classify the player's condition.",
+      "Combined the BERT and DNN outputs in a fuzzy logic system that makes the final decision about which advice to give.",
+      "Displayed the selected guidance as text and used text-to-speech (TTS) to read it aloud in the game.",
+      "Built the REST API integration between Unreal Engine 5 and the Python server."
     ],
     "metrics": [
       {
@@ -2351,12 +2352,21 @@
     "year": "2025-2026",
     "role": "Unreal Engine Developer",
     "order": 25,
-    "summary": "A survival game on Mars built in Unreal Engine 5 by a three-person team; its AI assistant LISA was my final project.",
+    "summary": "Stranded on an abandoned Mars, the player must manage dwindling oxygen and other survival needs while searching for a satellite signal to get home.",
     "overview": [
-      "REDLIFE: Survival on Mars is a survival game built in Unreal Engine 5 by a three-person team between January 2025 and June 2026.",
-      "The in-game AI assistant, LISA, is shown as its own project in the AI category."
+      "The last human settlers have left Mars. Stranded on the planet, the player must find a signal, make contact with a satellite and find a way back to Earth.",
+      "Our three-person team built the prototype in Unreal Engine 5 between January 2025 and June 2026. I developed the core survival systems and LISA, the voice assistant featured in the AI section of this portfolio."
     ],
-    "contributions": [],
+    "contributions": [
+      "Implemented player movement and tracked five survival stats: health, oxygen, stamina, hunger and thirst.",
+      "Built an inventory with drag-and-drop item swapping, dedicated armor slots and quickslots for fast access.",
+      "Implemented five item types: armor, weapons, tools, food and materials.",
+      "Developed the Data Archive, Data Log and Data Blueprint systems.",
+      "Built the Fabricator, a crafting station where players use blueprints to create items.",
+      "Added beacons that guide players to objective locations.",
+      "Implemented spoken dialogue for the player character with matching subtitles.",
+      "Integrated LISA so players can ask questions aloud and hear her responses."
+    ],
     "technologies": ["Unreal Engine 5"],
     "wideGallery": true
   },
